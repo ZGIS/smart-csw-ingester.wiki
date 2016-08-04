@@ -12,3 +12,5 @@ csw.doc.url="http://geoportal.doc.govt.nz/geoportal/csw"
 csw.gns.url="http://data.gns.cri.nz/metadata/srv/eng/csw"
 csw.geonetwork.url="http://portal.smart-project.info/pycsw/csw"
 ```
+
+http://test.smart-project.info/smart/meta/records/linz?uuid=23bdd7a3-fd21-daf1-7825-0d3bdc256f9d
